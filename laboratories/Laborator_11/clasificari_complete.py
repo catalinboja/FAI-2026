@@ -123,7 +123,7 @@ def get_cei_mai_apropiati(date_antrenare, dosar, k = 3, atribute = ATRIBUTE_KNN)
 
 # metoda care stabileste in ce grup va merge dosarul in functie de numarul de puncte apropiate
 # sunt luate in calcul doar 2 valori
-def prezice_knn(date_antrenare, dosar, k):
+def get_prezice_knn(date_antrenare, dosar, k):
     vecini = get_cei_mai_apropiati(date_antrenare, dosar, k)
 
     voturi_0 = 0
@@ -181,6 +181,7 @@ date_test = imparte_date(dosare)[1]
 DOSAR_TEST = {"venit": 6.0, "vechime":4, "datorii": 3, "rambursat": 0}
 print("Cei mai apropiati vecini:", get_cei_mai_apropiati(date_antrenare, DOSAR_TEST, k = 3))
 
-print("Clasificare dosar test:", prezice_knn(date_antrenare, DOSAR_TEST, k = 3))
+print("Clasificare dosar test:", get_prezice_knn(date_antrenare, DOSAR_TEST, k = 3))
+print("Clasificare dosar D20:", get_prezice_knn(date_antrenare, dosare["D20"], k = 3))
 
 print("Acuratete rezultate: ", get_acuratete([1,0,1],[1,1,1]))
