@@ -1,0 +1,16 @@
+id;venit;vechime;datorii;contract;rambursat
+D01;3200;4.5;6100;Permanent;0
+D02;6500;5.4;2600;temporar;1
+D03;8100;3.9;6900; PERMANENT ;0
+D04;8000;6.1;6400;independent;1
+D05;2600;9.5;2100;permanent;1
+D06;8500;4.2;500;Temporar;1
+D07;2400;9.4;5600;temporar;0
+D08;7000;;6200;permanent;0
+D09;abc;1.3;2900;independent;0
+D10;2600;0.9;0;permanent;1
+D11;-6900;8.4;4600;temporar;1
+D12;4900;9.3;7600;necunoscut;0
+D02;6500;5.4;2600;temporar;1
+D13;2100;7.5;1100;permanent;2
+D14;6100;0.7;4700; TEMPORAR ;0
